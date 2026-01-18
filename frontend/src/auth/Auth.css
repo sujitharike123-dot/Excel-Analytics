@@ -1,0 +1,85 @@
+.auth-container {
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.auth-left {
+  flex: 2;
+  background: url("../assets/login-bg.png") center/cover no-repeat;
+  color: white;
+  display: flex;
+  align-items: flex-end;
+  padding: 60px;
+}
+
+.auth-left h1 {
+  font-size: 36px;
+}
+
+.auth-left p {
+  font-size: 16px;
+  opacity: 0.8;
+}
+
+.auth-left-text {
+  position: absolute;
+  top: 40px;
+  left: 40px;
+  color: black;
+  font-weight: 700;
+}
+
+
+.auth-right {
+  flex: 1;
+  background: #0f172a;
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: white;
+}
+
+.role-switch {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.role-switch button {
+  flex: 1;
+  background: #1e293b;
+  border: none;
+  color: white;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.role-switch .active {
+  background: #5b4bff;
+}
+
+form input {
+  width: 100%;
+  padding: 12px;
+  background: #1e293b;
+  border: none;
+  color: white;
+  margin-bottom: 15px;
+}
+
+form button {
+  width: 100%;
+  padding: 12px;
+  background: #5b4bff;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.switch-text span {
+  color: #5b4bff;
+  cursor: pointer;
+}
+

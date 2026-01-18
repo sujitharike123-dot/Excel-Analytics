@@ -1,0 +1,42 @@
+.verify-container {
+  display: flex;
+  height: 100%;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #222;
+}
+
+.left-panel {
+  flex: 1.2;
+  background: #a7a2a2;
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.right-panel {
+  flex: 0.8;
+  background: #1c1c1c;
+  color: white;
+  padding: 50px;
+}
+
+input {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+}
+
+button {
+  padding: 12px;
+  border-radius: 8px;
+  background: black;
+  color: white;
+  cursor: pointer;
+}
+
+.secondary {
+  background: white;
+  color: black;
+}
